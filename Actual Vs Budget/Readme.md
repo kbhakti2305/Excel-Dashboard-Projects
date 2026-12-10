@@ -1,6 +1,6 @@
 # Actual vs Budget Analysis | Excel
 
-A simple Excel workbook that compares planned spending (budget) with actual spending for 2026, by office, department and subcategory, and calculates the variance and variance % so over- and under-spending is easy to see.
+A Excel workbook that compares planned spending (budget) with actual spending for 2026, by office, department and subcategory, and calculates the variance and variance % so over- and under-spending is easy to see.
 
 **Tools:** Microsoft Excel · PivotTables · Slicers · Lookup Functions
 **Period covered:** January – April 2026
